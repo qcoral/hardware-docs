@@ -26,6 +26,7 @@ The most useful thing you can get from this though is to get into the habbit of 
 
 - [Ellis' 3D print tuning guide](https://ellis3dp.com/Print-Tuning-Guide/) has swaths of really useful information
 - [The Keyboard Atelier Designer Spreadsheet](https://docs.google.com/spreadsheets/d/1K0jNUZzxTTMkgzo043dxc4vBEOrxNa8jVf4VHk-B27U/edit?gid=0#gid=0)
+- [ZMK Designguide](https://github.com/ebastler/zmk-designguide#USB-connector-and-protections) contains a bunch of proven hardware blocks and examples that you can use in your very own wireless keyboard
 - [Ricky Hartley: How to Achieve Proper Grounding](https://www.youtube.com/live/ySuUZEjARPY) an excellent video going into how electricity flows inside PCBs and how to create robust PCBs with great signal integrity
 - [Ricky Hartley: Differential Pairs](https://youtu.be/QG0Apol-oj0) goes into how differential pairs actually work in PCBs, and clears up a bunch of common misconceptions
 - [Phil’s Lab: KiCAD Hardware Design Tutorial](https://youtu.be/O-zNn5k5Bn4) really good video going through how to use KiCAD and also has a bunch of rules of thumb you should know
