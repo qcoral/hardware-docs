@@ -55,6 +55,7 @@ AliExpress is still usually your go-to for this!
 ### PCBs
 
 - If you're in India, use [SEEED Studio's Fusion Service](https://www.seeedstudio.com/fusion_pcb.html). They take HCB cards and are by far the cheapest option
+- If you're in Egypt, [MZPCB](https://mzpcb.dino.icu/) is your best option if your PCB is within their specs. They're based in Egypt (fast shipping! sometimes same-day), give a flat 25% discount on all PCB orders to Hack Club users, and have no minimum order quantity. You can sometimes request same-day fabrication & delivery which is perfect if you're in a pinch :)
 - If you're from another country, use JLCPCB, they offer PCBs for under $6 shipped as long as its under 100x100mm
 - ENIG is not allowed unless you have golden fingers (on-PCB USB-C contacts etc. and this is also subject to a case by case approval, please also mention it to your reviewer).
 - Edge plating isn't allowed if it is only for the looks.
@@ -86,12 +87,32 @@ COMING SOON!
 
 ## Country Specific Notes
 
-### Egypt:
+### Egypt
 
-#### Parts
+**Parts & Tools:**
+- [RAM Electronics](https://www.ram-e-shop.com/) (Cytron certified, significantly lower pricing. Located in Cairo)
+- [Flux Electronix](https://fluxelectronix.com/) (3D printer parts and electronics. Located in Cairo)
+- [Lampatronics](https://lampatronics.com/) (Very competitive pricing, in many times it's cheaper than RAM. Located in Cairo. But they don't take international cards, so you will have to request a reimbursement)
+- [Free Electronics](https://free-electronic.com/) (Diverse stock of components and tools, good prices. Located in Cairo)
+- [Makers Electronics](https://makerselectronics.com/) (Very diverse stock of components and tools. Located in Alexandria, shipping to Cairo takes around 3 days)
 
-- Egypt has a store called RAM Electronics, which holds a certificate from Cytron, and it offers products at a significantly lower price. ([link](https://www.ram-e-shop.com/))
-- Additionally, there is Flux Electronics, which offers a wide range of 3D printer Parts and a vast selection of electronics. ([link](https://fluxelectronix.com/))
+**PCBs:**
+- [MZPCB](https://mzpcb.dino.icu/) is your best option if your PCB is within their specs. They're based in Egypt (fast shipping! sometimes same-day), give a flat 25% discount on all PCB orders to Hack Club users, and have no minimum order quantity. You can sometimes request same-day fabrication & delivery which is perfect if you're in a pinch :)
+- [UGE One](https://uge-one.com/) offer fabrication, but by quotation only.
+
+**3D Printing:**
+- [MZPCB](https://mzpcb.dino.icu/) also offers 3D printing services. Some orders can be delivered same-day, which is good if you have a deadline. 
+- [Lampatronics](https://lampatronics.com/home) offers 3D printing services.
+
+### Qatar
+**Parts & Tools:**
+- [Voltaat](https://www.voltaat.com/) (Electronics, components, and 3D printers. Gives discounts to Qatar University students. Same day delivery to most of Qatar. Also has a makerspace. Located in Doha)
+- [SmartQat](https://smartqat.com/) (Electronic components and tools and some chemistry things. Located in Al Rayan)
+- [Al Annabi](https://alannabi.qa/product-category/) (Sells some electronics components. Located in Doha.)
+
+**3D Printing:**
+- [Voltaat](https://www.voltaat.com/) (Offers 3D printing services)
+- [SmartQat](https://smartqat.com/) (Offers 3D printing training)
 
 ### India:
 
